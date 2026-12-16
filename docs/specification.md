@@ -259,7 +259,7 @@ Examples and formal schema definition: [`messaging-spam.json`](../schemas/v4/typ
 | `targeted_brands` | Recommended | `suspicious_registration` | array | Brands potentially targeted |
 | `asn` | Optional | all | integer | Autonomous System Number |
 | `attack_vector` | Optional | all | enum | e.g. `phishing`, `malware`, `data_leak`, `remote_compromise` |
-| `country_code` | Optional | all | string | ISO 3166-1 alpha-2 |
+| `country_code` | Optional | all | string | Country where the reporter viewed the content; an officially assigned ISO 3166-1 alpha-2 code (e.g. `US`), user-assigned codes such as `XX` rejected |
 | `dns_records` | Optional | all | object | Key DNS records (A, AAAA, MX, TXT) |
 | `dns_response` | Optional | all | object | DNS query metadata |
 | `hosting_provider` | Optional | all | string | e.g. `AWS`, `Cloudflare`, `DigitalOcean` |
